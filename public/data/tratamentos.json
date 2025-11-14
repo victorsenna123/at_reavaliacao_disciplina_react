@@ -1,0 +1,20 @@
+[
+  {
+    "nome": "Limpeza Facial",
+    "descricao": "Higienização profunda da pele",
+    "preco": 120,
+    "duracao": "60min"
+  },
+  {
+    "nome": "Massagem Relaxante",
+    "descricao": "Alívio de tensão muscular",
+    "preco": 150,
+    "duracao": "50min"
+  },
+  {
+    "nome": "Esfoliação Corporal",
+    "descricao": "Remoção de células mortas e hidratação",
+    "preco": 180,
+    "duracao": "70min"
+  }
+]
